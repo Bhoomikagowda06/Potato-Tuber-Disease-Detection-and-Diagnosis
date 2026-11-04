@@ -14,7 +14,7 @@ from tensorflow.keras.callbacks import ModelCheckpoint, EarlyStopping, ReduceLRO
 import matplotlib.pyplot as plt
 import os
 import pickle
-from sklearn.metrics import classification_report, confusion_matrix
+from sklearn.metrics import classification_report, confusion_matrix, recall_score
 import seaborn as sns
 
 
@@ -257,6 +257,7 @@ class PotatoDiseaseDetector:
 
         print("\n Classification Report:")
         print(classification_report(y_true, y_pred, target_names=self.class_names))
+    
 
         plt.figure(figsize=(10,8))
         cm = confusion_matrix(y_true, y_pred)
