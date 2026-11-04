@@ -1,0 +1,30 @@
+# Python environments
+.venv/
+myenv/
+venv/
+__pycache__/
+*.pyc
+
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Environment files
+.env
+.env.*
+
+# Build files
+frontend/dist/
+dist/
+
+# Cache
+.pytest_cache/
+# Training datasets
+binary_dataset/
+data/
+dataset/
+validation_dataset/
+
+# Test audio
+kannada_test.mp3
+frontend/kannada_test.mp3
