@@ -1,103 +1,120 @@
-🥔 Potato Tuber Disease Detection using Deep Learning
-📌 Project Overview
+# 🥔 PotatoCare AI – Potato Tuber Disease Detection and Diagnosis System
 
-This project is an AI-powered potato tuber disease detection system that automatically identifies diseases from potato images using deep learning and computer vision techniques.
+## 📌 Project Overview
 
-The system can classify potato tubers into 5 categories:
+PotatoCare AI is an AI-powered web application designed to detect and classify potato tuber diseases using deep learning and computer vision.
 
-Healthy
+The system uses a two-stage classification approach:
+1. **Potato Identification:** Identifies whether the uploaded image contains a potato.
+2. **Disease Classification:** Classifies the potato into one of five categories.
 
-Blackspot Bruising
+The five disease categories are:
+- Healthy Potato
+- Blackspot Bruising
+- Soft Rot
+- Brown Rot
+- Dry Rot
 
-Soft Rot
+## 🚀 Key Features
 
-Brown Rot
+- AI-based potato image detection and classification.
+- Two-stage classification using deep learning models.
+- MobileNetV2 transfer learning.
+- Image upload and camera capture.
+- Prediction confidence score.
+- Top-3 prediction results.
+- Disease symptoms, treatment and prevention information.
+- Multilingual voice assistance.
+- Weather information and forecast.
+- Prediction history.
+- PDF report generation.
 
-Dry Rot
+## 🧠 Deep Learning Model
 
-It also provides confidence scores, top-3 predictions, and Grad-CAM visual explanations to show which image regions influenced the model’s decision.
+The system uses TensorFlow and Keras with MobileNetV2 transfer learning for potato disease classification.
 
-🚀 Key Features
+A separate binary classification model is used to identify potato and non-potato images before disease classification.
 
-Deep Learning-based image classification
-Transfer learning using MobileNetV2
-Real-time disease prediction via Streamlit web app
-Grad-CAM heatmap visualization
-Data augmentation for improved accuracy
-Performance metrics: Accuracy, Precision, Recall, F1-Score
-Confusion matrix visualization
+## 🛠️ Technologies Used
 
-🧠 Technologies Used
+**Backend:**
+- Python
+- Flask
+- TensorFlow / Keras
+- NumPy
+- Pillow
+- gTTS
+- Open-Meteo API
 
-Python
-TensorFlow / Keras
-OpenCV
-NumPy & Pandas
-Matplotlib & Seaborn
-Streamlit
-Scikit-learn
+**Frontend:**
+- React
+- Vite
+- JavaScript
+- Recharts
+- Lucide React
 
+**Other Libraries:**
+- OpenCV
+- Pandas
+- Matplotlib
+- Scikit-learn
 
-The system supports two approaches:
+## 🖥️ How to Run the Project
 
-1️⃣ CNN from Scratch
+### Step 1 – Clone the Repository
 
-Custom convolutional neural network with:
+```bash
+git clone https://github.com/Bhoomikagowda06/Potato-Tuber-Disease-Detection-and-Diagnosis.git
+cd Potato-Tuber-Disease-Detection-and-Diagnosis
+```
 
-Multiple Conv layers
+### Step 2 – Create a Python Virtual Environment
 
-Batch Normalization
+```bash
+python -m venv .venv
+```
 
-Dropout for regularization
+Activate it on Windows:
 
-2️⃣ Transfer Learning (Used in Final Model)
+```powershell
+.venv\Scripts\activate
+```
 
-Base model: MobileNetV2
+### Step 3 – Install Backend Dependencies
 
-Frozen pretrained layers
-
-Custom classification head
-
-📊 Model Performance
-
-Test Results:
-
-Accuracy: 95.4%
-
-Precision: 95.6%
-
-Recall: 95.1%
-
-F1-Score: 95.3%
-
-🖥️ How to Run the Project
-Step 1 — Clone Repository
-git clone https://github.com/beulah0/PotatoDiseaseDetection.git
-
-cd PotatoDiseaseDetection
-
-Step 2 — Create Virtual Environment
-python -m venv myenv
-myenv\Scripts\activate
-
-Step 3 — Install Dependencies
+```bash
 pip install -r requirements.txt
+```
 
-Step 4 — Train Model (Optional)
-python train.py
+### Step 4 – Start the Flask Backend
 
-Step 5 — Run Web App
-streamlit run app.py
+```bash
+python backend.py
+```
 
-📸 Output Screens
+### Step 5 – Start the React Frontend
 
-The system provides:
-Disease prediction
+Open another terminal and run:
 
-Confidence score
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
-Top-3 predictions
+Open the local URL displayed by Vite in your browser.
 
-Grad-CAM explanation heatmap
+## 📊 Application Output
 
-Disease information (symptoms, prevention, treatment)
+The application provides:
+- Potato and non-potato image identification.
+- Potato disease prediction.
+- Prediction confidence and top-3 results.
+- Disease information and recommendations.
+- Multilingual voice assistance.
+- Weather updates.
+- Prediction history and PDF reports.
+
+## 🎯 Project Objective
+
+The main objective of PotatoCare AI is to help users identify potato tuber diseases and understand suitable preventive and treatment measures through an easy-to-use web application.

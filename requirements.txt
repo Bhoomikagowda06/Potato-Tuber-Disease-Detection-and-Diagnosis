@@ -1,10 +1,13 @@
-streamlit
+Flask
+flask-cors
 tensorflow
 numpy
-pillow
+Pillow
 opencv-python
 matplotlib
 scikit-learn
 seaborn
 pandas
 plotly
+requests
+gTTS
